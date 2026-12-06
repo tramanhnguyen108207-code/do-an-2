@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Tạo tài khoản | Comic Verse</title>
+        <link rel="stylesheet" href="login.css">
+        <script src="auth.js" defer></script>
+    </head>
+    <body class="login-page">
+        <header class="login-header">
+            <a class="login-brand" href="index.html">COMIC VERSE</a>
+        </header>
+        <main class="login-main login-main--compact">
+            <h1>Tạo tài khoản</h1>
+            <form class="login-form" data-auth-form data-auth-mode="signup">
+                <div class="login-field">
+                    <label for="email">Địa chỉ email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+                </div>
+                <div class="login-field">
+                    <label for="password">Mật khẩu (ít nhất 8 ký tự)</label>
+                    <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+                </div>
+                <div class="login-field">
+                    <label for="password-confirmation">Xác nhận mật khẩu</label>
+                    <input id="password-confirmation" name="password-confirmation" type="password" autocomplete="new-password" required>
+                </div>
+                <button class="login-submit" type="submit">TẠO TÀI KHOẢN</button>
+            </form>
+            <nav class="login-actions" aria-label="Đăng nhập">
+                <a href="login.html">ĐÃ CÓ TÀI KHOẢN? ĐĂNG NHẬP</a>
+            </nav>
+            <p class="login-status" id="auth-status" aria-live="polite"></p>
+        </main>
+        <footer class="login-footer">
+            <span>Điều khoản sử dụng</span>
+            <span aria-hidden="true">|</span>
+            <span>Chính sách bảo mật</span>
+            <span aria-hidden="true">|</span>
+            <span>Quản lý cookie</span>
+        </footer>
+    </body>
+</html>

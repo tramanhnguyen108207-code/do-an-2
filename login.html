@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Đăng nhập | Comic Verse</title>
+        <link rel="stylesheet" href="login.css">
+        <script src="auth.js" defer></script>
+    </head>
+    <body class="login-page">
+        <header class="login-header">
+            <a class="login-brand" href="index.html">COMIC VERSE</a>
+        </header>
+        <main class="login-main">
+            <h1>Đăng nhập</h1>
+            <form class="login-form" data-auth-form data-auth-mode="login">
+                <div class="login-field">
+                    <label for="username">Tài khoản</label>
+                    <input id="username" name="username" type="text" autocomplete="username" required>
+                </div>
+                <div class="login-field">
+                    <label for="password">Mật khẩu</label>
+                    <input id="password" name="password" type="password" autocomplete="current-password" required>
+                </div>
+                <button class="login-submit" type="submit">ĐĂNG NHẬP</button>
+            </form>
+            <nav class="login-actions" aria-label="Tùy chọn tài khoản">
+                <a href="forgot-password.html">BẠN QUÊN MẬT KHẨU?</a>
+                <span aria-hidden="true">|</span>
+                <a href="signup.html">TẠO TÀI KHOẢN</a>
+            </nav>
+            <p class="login-status" id="auth-status" aria-live="polite"></p>
+        </main>
+        <footer class="login-footer">
+            <span>Điều khoản sử dụng</span>
+            <span aria-hidden="true">|</span>
+            <span>Chính sách bảo mật</span>
+            <span aria-hidden="true">|</span>
+            <span>Quản lý cookie</span>
+        </footer>
+    </body>
+</html>

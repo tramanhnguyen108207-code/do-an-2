@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Cart | Comic Verse</title>
+        <link rel="stylesheet" href="cart.css">
+        <script src="cart.js" defer></script>
+    </head>
+    <body class="cart-page">
+        <div class="cart-backdrop" aria-hidden="true"></div>
+        <aside class="cart-panel" aria-labelledby="cart-title">
+            <header class="cart-panel-header">
+                <h2 id="cart-title">Cart</h2>
+                <a class="cart-close" href="catalog.html" aria-label="Close cart and return to catalog">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 5l14 14M19 5L5 19"></path>
+                    </svg>
+                </a>
+            </header>
+            <section class="cart-empty" aria-label="Empty cart">
+                <svg class="cart-empty-icon" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M3 5h4l3.2 15.1a3 3 0 0 0 2.9 2.4h11.3a3 3 0 0 0 2.9-2.2L30 11H9"></path>
+                    <circle cx="13" cy="27" r="1.7"></circle>
+                    <circle cx="24" cy="27" r="1.7"></circle>
+                </svg>
+                <h3>Your cart is empty</h3>
+                <p>Add items to get started</p>
+            </section>
+            <section class="cart-items" aria-label="Items in cart" hidden></section>
+            <section class="cart-success" role="status" aria-live="polite" hidden></section>
+            <footer class="cart-summary">
+                <div class="cart-subtotal">
+                    <strong>Subtotal:</strong>
+                    <span>0đ</span>
+                </div>
+                <button class="cart-checkout" type="button" disabled>Checkout</button>
+                <p class="cart-checkout-hint">Add an item to your cart to checkout</p>
+                <p class="cart-page-status" data-cart-status aria-live="polite"></p>
+            </footer>
+        </aside>
+    </body>
+</html>
